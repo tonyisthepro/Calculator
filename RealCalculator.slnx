@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RealCalculator/RealCalculator.vcxproj" Id="48207b0d-3ca9-4c9b-8eda-1dd8facc7b93" />
+</Solution>
